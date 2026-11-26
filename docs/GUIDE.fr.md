@@ -7,6 +7,12 @@
 
 Légende : 🖥 = sur le PC, 📱 = sur la tablette.
 
+### Vidéo de présentation (`16:9` · 2:01 · Voix vietnamienne)
+
+[![Voir la vidéo MatePad 11 → HarmonyOS 4.2 + microG](../images/video-guide-poster.jpg)](https://github.com/ngojclee/matepad11-hos42-google/releases/download/v1.2.3/matepad11-hos42-guide-16x9.mp4)
+
+> Cliquez sur l'aperçu pour lire/télécharger [`matepad11-hos42-guide-16x9.mp4`](https://github.com/ngojclee/matepad11-hos42-google/releases/download/v1.2.3/matepad11-hos42-guide-16x9.mp4) (1080p, 27,2 Mo) résumant les étapes `0 → F`, les 3 alertes anti-brick et le skill IA `lnc-matepad11`.
+
 ---
 
 ## 0. Ce que fait réellement la procédure

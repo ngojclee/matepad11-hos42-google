@@ -6,6 +6,12 @@
 
 Legend: 🖥 = on the PC, 📱 = on the tablet.
 
+### Video walkthrough (`16:9` · 2:01 · Vietnamese narration)
+
+[![Watch MatePad 11 → HarmonyOS 4.2 + microG Video Guide](../images/video-guide-poster.jpg)](https://github.com/ngojclee/matepad11-hos42-google/releases/download/v1.2.3/matepad11-hos42-guide-16x9.mp4)
+
+> Click the poster to open/download [`matepad11-hos42-guide-16x9.mp4`](https://github.com/ngojclee/matepad11-hos42-google/releases/download/v1.2.3/matepad11-hos42-guide-16x9.mp4) (1080p, 27.2 MB) walking through Stages `0 → F`, the 3 anti-brick checks, and `skills/lnc-matepad11`.
+
 ---
 
 ## 0. What the procedure actually does

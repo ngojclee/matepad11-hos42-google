@@ -11,6 +11,12 @@ Before : DBY-W09S  2.0.0.278 (C432E2R2P1)  · Android 10 · locked bootloader ·
 After  : DBY-W09   4.2.0.208  (C00E100)    · Android 12 · unlocked bootloader · microG (signature spoofing ON)
 ```
 
+## Video walkthrough (`16:9` · 2:01 · Vietnamese voiceover)
+
+[![Watch MatePad 11 → HarmonyOS 4.2 + microG Video Guide](images/video-guide-poster.jpg)](https://github.com/ngojclee/matepad11-hos42-google/releases/download/v1.2.3/matepad11-hos42-guide-16x9.mp4)
+
+> Click the poster above to play/download the **1080p MP4 walkthrough** ([`matepad11-hos42-guide-16x9.mp4`](https://github.com/ngojclee/matepad11-hos42-google/releases/download/v1.2.3/matepad11-hos42-guide-16x9.mp4), 27.2 MB) covering Stages `0 → F`, all 3 anti-brick checks (`HOS 3` EDL lock, `ABL` unlock before 4.2, `is-userspace: no` vs `fastbootd`), microG gains/limits, and the `skills/lnc-matepad11` AI-agent workflow.
+
 ---
 
 ## Read this first

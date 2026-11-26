@@ -6,6 +6,12 @@
 
 Quy ước: 🖥 = làm trên PC, 📱 = làm trên tablet.
 
+### Video hướng dẫn nhanh (`16:9` · 2:01 · Tiếng Việt)
+
+[![Xem video hướng dẫn MatePad 11 lên HarmonyOS 4.2 + microG](../images/video-guide-poster.jpg)](https://github.com/ngojclee/matepad11-hos42-google/releases/download/v1.2.3/matepad11-hos42-guide-16x9.mp4)
+
+> Bấm vào ảnh trên để xem/tải bản video 1080p ([`matepad11-hos42-guide-16x9.mp4`](https://github.com/ngojclee/matepad11-hos42-google/releases/download/v1.2.3/matepad11-hos42-guide-16x9.mp4)) tóm tắt đủ 6 chặng `A → F`, 3 điểm cảnh báo chống brick và cách dùng skill AI `lnc-matepad11`.
+
 ---
 
 ## 0. Quy trình gồm những gì
